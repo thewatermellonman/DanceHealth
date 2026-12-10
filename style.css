@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff7fa;
+    color: #694653;
+    font-family: Georgia, serif;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: #f8dce7;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #946879;
+    letter-spacing: 1px;
+}
+
+/* Main content */
+
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Introduction */
+
+.intro {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border: 1px solid #f0d7e1;
+    border-radius: 18px;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.intro h2 {
+    color: #b36e89;
+    margin-bottom: 12px;
+}
+
+/* Research papers */
+
+.papers h2 {
+    text-align: center;
+    color: #a85e7b;
+    margin-bottom: 25px;
+    font-size: 27px;
+}
+
+.paper-card {
+    background: white;
+    border: 1px solid #efd4df;
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 20px;
+    transition: 0.2s ease;
+}
+
+.paper-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px #efd4df;
+}
+
+.number {
+    color: #c27b97;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.paper-card h3 {
+    margin: 12px 0;
+    font-size: 22px;
+}
+
+.paper-card p {
+    color: #927582;
+    margin-bottom: 22px;
+    line-height: 1.6;
+}
+
+/* Research link */
+
+.paper-card a {
+    display: inline-block;
+    background: #e9a9c1;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.paper-card a:hover {
+    background: #d486a5;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #f8dce7;
+    color: #946879;
+    margin-top: 30px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    .paper-card {
+        padding: 22px;
+    }
+}
